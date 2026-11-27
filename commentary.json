@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-22T21:02:49.827Z",
+  "generated": "2026-11-27T23:15:51.397Z",
   "model": "claude-opus-5-5",
   "season": 2026,
   "week": 13,
   "poll": "Week 13",
   "games": {
-    "401856756": "Karan has 20 points on Texas, which moved up from No.8 to No.5 in this week's poll and now plays on the road at Texas A&M. The matchup to watch is Texas's 13th-ranked scoring defense against a Texas A&M offense that ranks 104th in scoring. Merc's Texas A&M, at 4-7, is worth nothing to him this week.",
-    "401856757": "Alabama is favored by 16.5 at home, and the stat ranks point the same way: Alabama's offense, 17th in scoring, faces Auburn's defense, 64th in points allowed. John's 20 points come from Alabama's No.6 spot, reached by moving up from No.7. Ty gets something only if 7-4 Auburn wins and climbs into the poll.",
-    "401856759": "For Karan, the stake is Florida's new No.20 spot after a move up from No.23, and it goes on the road to face Merc's 5-6 Florida State. Neither defense ranks well, with Florida's defense, 83rd in points allowed, and Florida State's defense, 88th in points allowed.",
-    "401856763": "The line makes Missouri a 1.5-point favorite at home even though Oklahoma is ranked higher. Both teams entered the poll this week, so Chris has 5 points and Karan has 3 riding on keeping their new places. Oklahoma's offense, 102nd in scoring, ranks well below Missouri's offense, 56th in scoring.",
-    "401856879": "Texas Tech moved up from No.11 to No.9 in this week's poll, and Chris now plays at home to keep it there. The strongest pairing is Texas Tech's 16th-ranked scoring offense against a TCU defense that ranks 16th in points allowed. TCU is 5-6 and unranked, so it scores zero for Mike.",
-    "401858536": "Iowa's top-ranked scoring defense is the best unit on the field, and it faces Nebraska's offense, 46th in scoring. Murph's 10 points ride on Iowa holding No.13 at home. John's Nebraska is unranked but draws enough votes to be worth 2 to him, and a win could lift it into the poll."
+    "401856756": "Karan holds all 20 points in this one after Texas moved from No.8 to No.5; Merc's 4-7 Texas A&M holds none. The line makes Texas a 10.5-point road favorite, and the stat ranks back it: a Texas defense that ranks 13th in points allowed gets a Texas A&M offense that ranks 104th in scoring.",
+    "401856757": "Alabama's units both rank well above Auburn's: Alabama's offense, 17th in scoring, faces Auburn's defense, 64th in points allowed, and Alabama's defense, 15th in points allowed, faces Auburn's offense, 59th in scoring. Alabama went from No.7 to No.6 this week, giving John 20 points to defend at home. Ty's 7-4 Auburn is unranked and can only gain.",
+    "401856759": "At 5-6, Florida State is unranked, so Merc's side of this game is worth no points. Karan's Florida rose from No.23 to No.20, and Florida's offense, 36th in scoring, goes against Florida State's defense, 89th in points allowed.",
+    "401856763": "Missouri is favored by just 1.5, and the stat ranks give little help: Oklahoma's 17th-ranked scoring defense is the best unit on the field and Oklahoma's offense, 103rd in scoring, is the worst. Both teams entered the poll this week, Chris's Oklahoma at No.19 and Karan's Missouri at No.24, so each owner has a fresh ranking to hold.",
+    "401856879": "Texas Tech climbed from No.11 to No.9 in this week's poll, and Chris has 15 points on the 11-1 team at home. Texas Tech's 10th-ranked scoring offense meets TCU's defense, 31st in points allowed, which ranks well above the TCU offense. Mike's 5-7 team carries no points into the game.",
+    "401858536": "Two strong defenses meet here: Iowa's top-ranked scoring defense and Nebraska's 11th-ranked scoring defense, each facing an offense ranked well below it. Murph has 10 points on 10-2 Iowa, the larger stake in this game. John's 7-5 Nebraska is unranked but receiving votes, worth 2 points, and a road win could help it move into the poll."
   },
   "teams": {
-    "401856756": "Texas A&M's 104th-ranked scoring offense takes on Texas's 13th-ranked scoring defense. The other way, Texas's offense ranks 36th and Texas A&M's defense 30th.",
+    "401856756": "Texas A&M's 104th-ranked scoring offense takes on Texas's 13th-ranked scoring defense. The other way, Texas's offense ranks 36th and Texas A&M's defense 28th.",
     "401856757": "Alabama's 17th-ranked scoring offense takes on Auburn's 64th-ranked scoring defense. The other way, Auburn's offense ranks 59th and Alabama's defense 15th.",
-    "401856759": "Florida's 36th-ranked scoring offense takes on Florida State's 88th-ranked scoring defense. The other way, Florida State's offense ranks 74th and Florida's defense 83rd.",
-    "401856763": "Oklahoma's 102nd-ranked scoring offense takes on Missouri's 47th-ranked scoring defense. The other way, Missouri's offense ranks 56th and Oklahoma's defense 18th.",
-    "401856879": "TCU's 102nd-ranked scoring offense takes on Texas Tech's 54th-ranked scoring defense. The other way, Texas Tech's offense ranks 16th and TCU's defense 16th.",
+    "401856759": "Florida's 36th-ranked scoring offense takes on Florida State's 89th-ranked scoring defense. The other way, Florida State's offense ranks 74th and Florida's defense 84th.",
+    "401856763": "Oklahoma's 103rd-ranked scoring offense takes on Missouri's 47th-ranked scoring defense. The other way, Missouri's offense ranks 56th and Oklahoma's defense 17th.",
+    "401856879": "TCU's 102nd-ranked scoring offense takes on Texas Tech's 58th-ranked scoring defense. The other way, Texas Tech's offense ranks 10th and TCU's defense 31st.",
     "401858536": "Iowa's 65th-ranked scoring offense takes on Nebraska's 11th-ranked scoring defense. The other way, Nebraska's offense ranks 46th and Iowa's defense 1st."
   }
 }
