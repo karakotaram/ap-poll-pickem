@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-27T23:15:51.397Z",
+  "generated": "2026-11-29T22:09:43.726Z",
   "model": "claude-opus-5-5",
   "season": 2026,
-  "week": 13,
-  "poll": "Week 13",
+  "week": 14,
+  "poll": "Week 14",
   "games": {
-    "401856756": "Karan holds all 20 points in this one after Texas moved from No.8 to No.5; Merc's 4-7 Texas A&M holds none. The line makes Texas a 10.5-point road favorite, and the stat ranks back it: a Texas defense that ranks 13th in points allowed gets a Texas A&M offense that ranks 104th in scoring.",
-    "401856757": "Alabama's units both rank well above Auburn's: Alabama's offense, 17th in scoring, faces Auburn's defense, 64th in points allowed, and Alabama's defense, 15th in points allowed, faces Auburn's offense, 59th in scoring. Alabama went from No.7 to No.6 this week, giving John 20 points to defend at home. Ty's 7-4 Auburn is unranked and can only gain.",
-    "401856759": "At 5-6, Florida State is unranked, so Merc's side of this game is worth no points. Karan's Florida rose from No.23 to No.20, and Florida's offense, 36th in scoring, goes against Florida State's defense, 89th in points allowed.",
-    "401856763": "Missouri is favored by just 1.5, and the stat ranks give little help: Oklahoma's 17th-ranked scoring defense is the best unit on the field and Oklahoma's offense, 103rd in scoring, is the worst. Both teams entered the poll this week, Chris's Oklahoma at No.19 and Karan's Missouri at No.24, so each owner has a fresh ranking to hold.",
-    "401856879": "Texas Tech climbed from No.11 to No.9 in this week's poll, and Chris has 15 points on the 11-1 team at home. Texas Tech's 10th-ranked scoring offense meets TCU's defense, 31st in points allowed, which ranks well above the TCU offense. Mike's 5-7 team carries no points into the game.",
-    "401858536": "Two strong defenses meet here: Iowa's top-ranked scoring defense and Nebraska's 11th-ranked scoring defense, each facing an offense ranked well below it. Murph has 10 points on 10-2 Iowa, the larger stake in this game. John's 7-5 Nebraska is unranked but receiving votes, worth 2 points, and a road win could help it move into the poll."
+    "401858318": "Murph is the one owner with anything riding on this ACC title game, and his Miami is favored by 3 at a neutral site. That line follows the poll more than the stat ranks: Wake Forest's top-ranked scoring offense faces Miami's 21st-ranked scoring defense. Wake Forest, undrafted, moved up from No.8 to No.7 this week.",
+    "401869533": "Chris owns both sides of this neutral-site Big 12 title game, so what matters to him is where each team lands in the next poll. Unbeaten Utah carries 20 of his points; Texas Tech, up from No.9 to No.8 this week, carries 15. A Texas Tech offense that ranks 11th in scoring meets Utah's 22nd-ranked scoring defense.",
+    "401869534": "Indiana moved up from No.12 to No.10 this week, and UCLA went the other way, from No.10 to No.15. Merc holds the 15 points on Indiana, and nobody drafted UCLA. Indiana's 5th-ranked scoring defense meets a UCLA offense that ranks 54th in scoring.",
+    "401869542": "At 6-6 and unranked, San Diego State comes to Boise as a 16.5-point underdog. The widest gap is San Diego State's defense, 114th in points allowed, against Boise State's 8th-ranked scoring offense. Ty owns Boise State, which slipped from No.22 to No.23 this week, so a loss could push it further down.",
+    "401869545": "Ty and Karan are on opposite sides here, and with Georgia already No. 1, Ty's 25 points can only go down. Karan's Texas, at No. 5, has room to climb. The strongest meeting of units is Georgia's offense, 2nd in scoring, against a Texas defense that ranks 10th in points allowed.",
+    "401874049": "New Mexico's defense, 3rd in points allowed, and North Dakota State's 7th-ranked scoring defense are both among the better units in the country. Mike's 2 points on New Mexico come from its place among teams receiving votes. It is favored by 7 at home, and a win gives it a chance to move into the poll."
   },
   "teams": {
-    "401856756": "Texas A&M's 104th-ranked scoring offense takes on Texas's 13th-ranked scoring defense. The other way, Texas's offense ranks 36th and Texas A&M's defense 28th.",
-    "401856757": "Alabama's 17th-ranked scoring offense takes on Auburn's 64th-ranked scoring defense. The other way, Auburn's offense ranks 59th and Alabama's defense 15th.",
-    "401856759": "Florida's 36th-ranked scoring offense takes on Florida State's 89th-ranked scoring defense. The other way, Florida State's offense ranks 74th and Florida's defense 84th.",
-    "401856763": "Oklahoma's 103rd-ranked scoring offense takes on Missouri's 47th-ranked scoring defense. The other way, Missouri's offense ranks 56th and Oklahoma's defense 17th.",
-    "401856879": "TCU's 102nd-ranked scoring offense takes on Texas Tech's 58th-ranked scoring defense. The other way, Texas Tech's offense ranks 10th and TCU's defense 31st.",
-    "401858536": "Iowa's 65th-ranked scoring offense takes on Nebraska's 11th-ranked scoring defense. The other way, Nebraska's offense ranks 46th and Iowa's defense 1st."
+    "401858318": "Wake Forest's top-ranked scoring offense takes on Miami's 21st-ranked scoring defense. The other way, Miami's offense ranks 3rd and Wake Forest's defense 8th.",
+    "401869533": "Utah's 7th-ranked scoring offense takes on Texas Tech's 59th-ranked scoring defense. The other way, Texas Tech's offense ranks 11th and Utah's defense 22nd.",
+    "401869534": "UCLA's 54th-ranked scoring offense takes on Indiana's 5th-ranked scoring defense. The other way, Indiana's offense ranks 34th and UCLA's defense 12th.",
+    "401869542": "Boise State's 8th-ranked scoring offense takes on San Diego State's 114th-ranked scoring defense. The other way, San Diego State's offense ranks 85th and Boise State's defense 82nd.",
+    "401869545": "Texas's 42nd-ranked scoring offense takes on Georgia's 2nd-ranked scoring defense. The other way, Georgia's offense ranks 2nd and Texas's defense 10th.",
+    "401874049": "North Dakota State's 60th-ranked scoring offense takes on New Mexico's 3rd-ranked scoring defense. The other way, New Mexico's offense ranks 28th and North Dakota State's defense 7th."
   }
 }
