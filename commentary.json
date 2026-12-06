@@ -1,23 +1,13 @@
 {
-  "generated": "2026-12-04T22:20:46.652Z",
+  "generated": "2026-12-06T22:21:43.425Z",
   "model": "claude-opus-5-5",
   "season": 2026,
-  "week": 14,
-  "poll": "Week 14",
+  "week": 15,
+  "poll": "Week 15",
   "games": {
-    "401858318": "Wake Forest's top-ranked scoring offense is the best unit on the field, and it faces Miami's 21st-ranked scoring defense. Murph is the only owner with points in this game: 20 on Miami, against an unowned Wake Forest that just moved up to No.7.",
-    "401869533": "Texas Tech just moved up from No.9 to No.8, and its opponent is unbeaten Utah, also drafted by Chris. One of his teams leaves this game with a loss either way. Texas Tech's defense, 59th in points allowed, is the weakest unit on the field and draws Utah's offense, 7th in scoring.",
-    "401869534": "Indiana is a 14-point favorite, and the stat ranks agree: Indiana's 5th-ranked scoring defense faces UCLA's offense, 54th in scoring. Merc's Indiana moved up from No.12 to No.10 this week, and UCLA, which fell from No.10 to No.15, has no owner.",
-    "401869542": "San Diego State comes in at 6-6 and unowned, and San Diego State's 114th-ranked scoring defense faces Boise State's 8th-ranked scoring offense, the widest gap in the game. Ty has 3 points on Boise State, which slipped from No.22 to No.23 this week, and the 17.5-point line suggests the market sees the same gap.",
-    "401869545": "Ty owns No.1 Georgia, so a win only holds his spot, and a loss on a neutral field is how his 25 points would shrink. Karan's Texas brings a Texas defense that ranks 10th in points allowed, but it is up against Georgia's 2nd-ranked scoring offense.",
-    "401874049": "Two strong defenses meet in this one: New Mexico's 3rd-ranked scoring defense and North Dakota State's 7th-ranked scoring defense. Mike's 2 points come from New Mexico sitting among the teams receiving votes, so he gets more only if it moves into the poll. North Dakota State is unowned."
+    "401862844": "Navy's 116th-ranked scoring defense meets Army's offense, 44th in scoring, the biggest gap between any two units in this neutral-site game. Army is favored by just 1.5 points, a narrow line given that its defense ranks well above Navy's. Murph's Navy is unranked and carries no points, so a loss costs him nothing, and Army has no owner."
   },
   "teams": {
-    "401858318": "Wake Forest's top-ranked scoring offense takes on Miami's 21st-ranked scoring defense. The other way, Miami's offense ranks 3rd and Wake Forest's defense 8th.",
-    "401869533": "Utah's 7th-ranked scoring offense takes on Texas Tech's 59th-ranked scoring defense. The other way, Texas Tech's offense ranks 11th and Utah's defense 22nd.",
-    "401869534": "UCLA's 54th-ranked scoring offense takes on Indiana's 5th-ranked scoring defense. The other way, Indiana's offense ranks 34th and UCLA's defense 12th.",
-    "401869542": "Boise State's 8th-ranked scoring offense takes on San Diego State's 114th-ranked scoring defense. The other way, San Diego State's offense ranks 85th and Boise State's defense 82nd.",
-    "401869545": "Texas's 42nd-ranked scoring offense takes on Georgia's 2nd-ranked scoring defense. The other way, Georgia's offense ranks 2nd and Texas's defense 10th.",
-    "401874049": "North Dakota State's 60th-ranked scoring offense takes on New Mexico's 3rd-ranked scoring defense. The other way, New Mexico's offense ranks 28th and North Dakota State's defense 7th."
+    "401862844": "Army's 44th-ranked scoring offense takes on Navy's 116th-ranked scoring defense. The other way, Navy's offense ranks 47th and Army's defense 57th."
   }
 }
