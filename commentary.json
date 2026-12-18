@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-12T07:24:06.455Z",
+  "generated": "2026-12-18T19:31:15.525Z",
   "model": "claude-opus-5-5",
   "season": 2026,
-  "week": 15,
+  "week": 1,
   "poll": "Week 15",
   "games": {
-    "401862844": "Navy is favored by 3 at a neutral site, though the stat ranks lean the other way: a Navy defense that ranks 116th in points allowed meets Army's offense, 44th in scoring. Murph has no points on 5-6 Navy and Army has no owner, so the pool has a stake here only if Navy climbs into the poll."
+    "401874295": "Indiana just moved up from No.10 to No.8 and now visits a BYU team that slipped from No.9 to No.10. Merc and Murph each have 15 points riding on their side. Indiana is a 1.5-point favorite on the road, and Indiana's 6th-ranked scoring defense is the best unit on the field.",
+    "401874296": "John's 15 points on Tennessee come from a team that dropped from No.6 to No.7, and Murph holds 10 on Iowa. This game pairs Iowa's top-ranked scoring defense with Tennessee's 4th-ranked scoring defense, and both rank far higher than either offense.",
+    "401874298": "Miami's 3rd-ranked scoring offense meets Texas Tech's defense, 66th in points allowed, the widest gap between any two units here. Murph has 20 points on Miami after its fall from No.4 to No.6, and Chris has 15 on Texas Tech.",
+    "401874426": "Houston's offense, 20th in scoring, is close to Oregon's 21st-ranked scoring offense; the difference is Oregon's defense, 33rd in points allowed, against Houston's 68th-ranked scoring defense. The line still has Oregon by 3.5 even though Houston is ranked higher. Oregon, John's team, just moved up from No.21 to No.20.",
+    "401874429": "John's Nebraska is unranked and would have to climb into the poll to earn him anything here. Karan holds the only points at stake, 5 on Florida. Nebraska's 14th-ranked scoring defense is the strongest unit of the four, and it faces Florida's offense, 39th in scoring.",
+    "401874430": "USC is favored by 1.5 at a neutral site, though Ole Miss's offense, 19th in scoring, ranks well above USC's offense, 33rd in scoring. Mike has the larger stake, 10 points on USC against Ty's 3 on Ole Miss."
   },
   "teams": {
-    "401862844": "Army's 44th-ranked scoring offense takes on Navy's 116th-ranked scoring defense. The other way, Navy's offense ranks 47th and Army's defense 57th."
+    "401874295": "BYU's 36th-ranked scoring offense takes on Indiana's 6th-ranked scoring defense. The other way, Indiana's offense ranks 34th and BYU's defense 19th.",
+    "401874296": "Iowa's 60th-ranked scoring offense takes on Tennessee's 4th-ranked scoring defense. The other way, Tennessee's offense ranks 41st and Iowa's defense 1st.",
+    "401874298": "Miami's 3rd-ranked scoring offense takes on Texas Tech's 66th-ranked scoring defense. The other way, Texas Tech's offense ranks 13th and Miami's defense 31st.",
+    "401874426": "Oregon's 21st-ranked scoring offense takes on Houston's 68th-ranked scoring defense. The other way, Houston's offense ranks 20th and Oregon's defense 33rd.",
+    "401874429": "Florida's 39th-ranked scoring offense takes on Nebraska's 14th-ranked scoring defense. The other way, Nebraska's offense ranks 63rd and Florida's defense 72nd.",
+    "401874430": "USC's 33rd-ranked scoring offense takes on Ole Miss's 68th-ranked scoring defense. The other way, Ole Miss's offense ranks 19th and USC's defense 51st."
   }
 }
